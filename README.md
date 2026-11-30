@@ -4,6 +4,11 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&lines=Building+Scalable+AI+Systems;ERP+%26+CRM+Architecture;FastAPI+%2F+Django+Backend+Developer;SaaS+Infrastructure+Engineer;Telegram+Automation+Systems" />
 
+<p align="center">
+  <a href="https://marimovdev.uz"><strong>marimovdev.uz</strong></a> ·
+  <a href="https://algo.marimovdev.uz">CodeHub</a>
+</p>
+
 </div>
 
 ---
@@ -14,6 +19,7 @@
 Name: Og'abek Marimov
 Role: AI Engineer & SaaS Architect
 Location: Uzbekistan
+Website: https://marimovdev.uz
 
 Focus:
   - AI Systems
